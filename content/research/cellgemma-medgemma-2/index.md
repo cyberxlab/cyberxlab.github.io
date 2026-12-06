@@ -16,6 +16,8 @@ tags:
 draft: false
 ---
 
+![Cover: From Bench to Bedside on Gemma 4](cover.jpg)
+
 In early December 2026, Google released two open-weight foundation models for life sciences and healthcare within three days on the Gemma 4 architecture: **CellGemma** (December 1, by Google DeepMind) and **MedGemma 2** (December 3, by Google Research). Together, they mark Google's first end-to-end open-weight bridge connecting upstream cellular and drug discovery with downstream clinical workflow orchestration.
 
 CellGemma is a non-conversational virtual cell perturbation model. With just 4.5B active parameters (roughly one-sixth the size of its predecessor, C2S-Scale 27B), it predicts human cellular transcriptomic responses to small-molecule drugs, cytokines, CRISPR edits, and real-world tumor therapies on a single workstation GPU. According to its official technical preprint, it is the only model to outperform the population mean baseline across all 32 held-out benchmark splits. MedGemma 2, meanwhile, evolves from static medical Q&A into a multimodal clinical agent backbone—natively integrating FHIR/SQL EHR querying, sandboxed Python clinical score calculation, and grounded guideline citations across a 26B MoE (3.8B active) server tier and an E4B (4/8-bit offline) edge tier.
